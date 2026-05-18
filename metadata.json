@@ -1,0 +1,8 @@
+{
+  "name": "Yottu-gld-exclusive Placeholder",
+  "description": "Een grappige under-construction pagina voor domeinnamen binnen het yottu-gld-exclusive project, inclusief een verwijzing naar yottu.nl.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
